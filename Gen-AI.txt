@@ -1,0 +1,5 @@
+Given a string, find a longest substring without repeating character if multiple access return the first one if none is longer than 2 character return -1.
+
+Generate a random 4 digit code (0-9, no returns) let user guess up to 10 times for each provide feedback: 'R' for right digit at the position and 'Y' for right digit at he wrong position and 'D' for wrong digit at wrong position
+
+Given a list of direction North, south, south, east, west, north, west cancel pair of opposite iteratively until none remain 
